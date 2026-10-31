@@ -23,7 +23,7 @@ void cfc(graphe*g) {
 }
 
 int main(void) {
-//	srand(time(NULL));
+	srand(time(NULL));
 	printf("hey\n");
 
 	for (int i=3;i<25;i++) {
